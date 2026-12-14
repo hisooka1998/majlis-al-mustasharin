@@ -1,4 +1,6 @@
 <div dir="rtl">
+ 
+[صفحة المهارة على منصة سايبر ستور](https://skills.cstoree.com/majlis-al-mustasharin/)
 
 # مجلس المستشارين
 
@@ -6,7 +8,7 @@
 
 مقابلة تعرف كل شيء عن مشروعك قبل أن يبدأ المجلس، ثم **ملف سوق** يبحث بمصادر عن واقع بلدك (القوانين، وطرق الدفع، والبنية التحتية، والزبون، والمنافسة)، ثم جمهور افتراضي من 1000 شخص يرى مشروعك من الخارج: فيهم من يمدح، ومن ينتقد، ومن يشنّ حملات تسقيط ومعارضة على مشروعك في سوشيال ميديا افتراضي، لتجرّب ردّك قبل أن يحدث ذلك في الواقع. بعدها 11 مستشاراً بعقلية أشهر رواد الأعمال والمستثمرين، يراجع توصياتهم **خبير سوق محلي** حتى تناسب سوقك، ولجنة تحكيم تقيّم التوصيات بطريقة دلفي ومقياس ليكرت ومعامل ألفا كرونباخ، ثم قرار وخطة عمل تصلك كملخص.
 
-### [⬇️ تحميل المهارة: majlis-al-mustasharin.zip](https://github.com/hisooka1998/majlis-al-mustasharin/raw/main/majlis-al-mustasharin.zip)
+### [⬇️ تحميل المهارة: majlis-al-mustasharin.zip](https://github.com/hisooka1998/majlis-al-mustasharin/releases/latest/download/majlis-al-mustasharin.zip)
 
 ---
 
@@ -161,7 +163,7 @@ flowchart TD
 
 ### على Claude (الموقع أو تطبيق الكمبيوتر)
 
-1. حمّل الملف [majlis-al-mustasharin.zip](https://github.com/hisooka1998/majlis-al-mustasharin/raw/main/majlis-al-mustasharin.zip) ولا تفك ضغطه.
+1. حمّل الملف [majlis-al-mustasharin.zip](https://github.com/hisooka1998/majlis-al-mustasharin/releases/latest/download/majlis-al-mustasharin.zip) ولا تفك ضغطه.
 2. افتح claude.ai.
 3. اذهب إلى **Settings ← Capabilities** وفعّل **Code execution and file creation** (قد يظهر باسم **Create and edit files**).
 4. اضغط **Plugins** في القائمة الجانبية (أو افتح claude.ai/plugins)، ثم **Add**، ثم **Upload plugin**، واختر الملف.
@@ -360,6 +362,6 @@ flowchart TD
 3. **Jury:** 15 domain experts (10 to 30) rate the council's recommendations blind on a 5-point Likert scale, in Delphi rounds, with Cronbach's alpha and Kendall's W. Most judges know the local market, and a recommendation that depends on something missing from it cannot score 4 or 5.
 4. **Decision:** a final summary for the owner with a 30/60/90-day plan, KPIs, stop signals and an evaluation record (JSON) for comparing future updates.
 
-**Install:** download [`majlis-al-mustasharin.zip`](https://github.com/hisooka1998/majlis-al-mustasharin/raw/main/majlis-al-mustasharin.zip), enable code execution in Claude, then upload it as a skill. Start with «اجمع المجلس».
+**Install:** download [`majlis-al-mustasharin.zip`](https://github.com/hisooka1998/majlis-al-mustasharin/releases/latest/download/majlis-al-mustasharin.zip), enable code execution in Claude, then upload it as a skill. Start with «اجمع المجلس».
 
 The crowd, social arena and jury are AI simulations meant to support thinking and preparation. They do not replace real customer or expert feedback. Legal points need confirmation from a local lawyer, and the output is not financial or legal advice.

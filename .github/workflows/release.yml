@@ -1,0 +1,24 @@
+name: Publish skill ZIP
+on:
+  push:
+    tags: ['v[0-9]*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package skill directory and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          name=majlis-al-mustasharin
+          test -s "$name/SKILL.md"
+          archive="$RUNNER_TEMP/$name.zip"
+          zip -qr "$archive" "$name"
+          unzip -t "$archive"
+          gh release create "$GITHUB_REF_NAME" "$archive" --verify-tag --title "$GITHUB_REF_NAME" --generate-notes
